@@ -1,0 +1,30 @@
+# ── Credenciales — NUNCA subir ──────────────────────────────────────────────
+.kaggle/
+kaggle.json
+*.env
+.env
+*token*
+secrets*
+
+# ── Datos crudos y BD (pesados / regenerables, no necesarios para el sitio) ──
+data/raw/
+*.db
+data/processed/*.db
+data/processed/*.rds
+
+# ── Caches Python / R ───────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+
+# ── OS / editor ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+
+# ── Deploy ──────────────────────────────────────────────────────────────────
+.vercel
+node_modules/
